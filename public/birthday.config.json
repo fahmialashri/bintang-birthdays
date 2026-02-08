@@ -1,0 +1,72 @@
+{
+  "person": {
+    "name": "Bintang",
+    "age": 21,
+    "version": "2.1"
+  },
+  "assets": {
+    "audioSrc": "/lagu.mp3",
+    "portraitSrc": "/bintang.png"
+  },
+  "interactions": {
+  "wishPatches": [
+    [
+      "\"Selamat ulang tahun yang ke-21, Bintang.\"",
+      "\"Aku berharap di usia yang baru ini, setiap harimu selalu dipenuhi dengan alasan untuk tersenyum.\"",
+      "\"Semoga segala urusanmu tahun ini dimudahkan, dan kamu selalu diberikan banyak keberuntungan.\"",
+      "\"Bahagia selalu ya, Bintang.\""
+    ],
+    [
+      "\"Aku doakan semua rencana dan impian yang sedang kamu susun bisa terwujud satu per satu dengan indah.\"",
+      "\"Semoga kamu selalu dikelilingi oleh kenyamanan dan banyak kabar baik setiap harinya.\"",
+      "\"Aku berharap kamu tidak pernah lelah untuk menjadi diri sendiri, karena kamu punya energi yang luar biasa bagi orang di sekitarmu.\"",
+      "\"Semoga apa yang kamu semogakan segera menjadi nyata.\""
+    ],
+    [
+      "\"Once again, happy 21st birthday, Bintang.\"",
+      "\"Stay shining, today and every day after.\"",
+      "\"Semoga tahun ini menjadi salah satu tahun terbaik dalam hidup kamu.\"",
+      "\"Enjoy your special day!\""
+    ]
+]
+},
+
+  "copy": {
+    "phase1": {
+      "line": "INITIALIZING_ACCESS_PROTOCOL...",
+      "button": "RUN BINTANG.v2.1 ?",
+      "footLeft": "SECURE_CHANNEL: ESTABLISHED",
+      "footRight": "PORT: 21"
+    },
+    "phase2": {
+      "title": "DECRYPTING_DATA...",
+      "complete": "DECRYPT_COMPLETE :: UNLOCKING_RENDER_PIPELINE...",
+      "checksumRunning": "RUN",
+      "checksumDone": "OK",
+      "ms": 3600
+    },
+    "phase3": {
+      "headerTitle": "SYSTEM_STATUS_LOGS",
+      "statusPills": ["STATUS: ONLINE", "VER: 2.1"],
+      "headline": "HAPPY 21ST BIRTHDAY, {NAME}",
+      "wishes": [
+        "\"Semoga tahun ini berjalan lancar tanpa hambatan...\"",
+        "\"Enjoy your special branch!\"",
+        "\"Semoga semua targetmu merge tanpa conflict 😄\""
+      ],
+      "commitLine": "/* commit: bintang_21st // build: stable // mode: celebration */",
+      "postLogsTitle": "POST_RUN_LOGS",
+      "postLogs": [
+        "LOG> memory_dump: SUCCESS",
+        "LOG> star_luminosity: MAX_BRIGHTNESS",
+        "LOG> new_age: {AGE}",
+        "LOG> reminder: \"take breaks, drink water, keep shining\"",
+        "LOG> ending: \"Happy birthday. You’re the main character in your own bright story.\""
+      ]
+    }
+  },
+  "theme": {
+    "bg": "#0a0a0a",
+    "green": "#00ff41"
+  }
+}
