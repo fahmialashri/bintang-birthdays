@@ -49,11 +49,6 @@
       "headerTitle": "SYSTEM_STATUS_LOGS",
       "statusPills": ["STATUS: ONLINE", "VER: 2.1"],
       "headline": "HAPPY 21ST BIRTHDAY, {NAME}",
-      "wishes": [
-        "\"Semoga tahun ini berjalan lancar tanpa hambatan...\"",
-        "\"Enjoy your special branch!\"",
-        "\"Semoga semua targetmu merge tanpa conflict 😄\""
-      ],
       "commitLine": "/* commit: bintang_21st // build: stable // mode: celebration */",
       "postLogsTitle": "POST_RUN_LOGS",
       "postLogs": [
